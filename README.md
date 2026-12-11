@@ -133,13 +133,7 @@ Real-time activity recognition from live webcam streams using 3D body landmark e
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Akhila0714&show_icons=true&theme=merko&hide_border=true&count_private=true&cache_seconds=1800" width="47%"/>
-&nbsp;
-<img src="https://streak-stats.demolab.com?user=Akhila0714&theme=merko&hide_border=true" width="47%"/>
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akhila0714&layout=donut&theme=merko&hide_border=true&langs_count=8&cache_seconds=1800" width="40%"/>
+<img src="https://streak-stats.demolab.com?user=Akhila0714&theme=merko&hide_border=true" width="60%"/>
 
 </div>
 
