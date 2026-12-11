@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:11998e,100:38ef7d&height=180&section=header&text=Cherepally%20Akhila&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Undergrad%20%7C%20AI%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=16&animation=fadeIn" />
+# 🌿 Cherepally Akhila
+
+### Computer Science Undergrad &nbsp;|&nbsp; AI & Full-Stack Developer
 
 <br/>
 
-[![Gmail](https://img.shields.io/badge/-cherepallyakhila%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:cherepallyakhila@gmail.com)&nbsp;
+[![Gmail](https://img.shields.io/badge/-Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:cherepallyakhila@gmail.com)&nbsp;
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cherepallyakhila/)&nbsp;
-[![GitHub](https://img.shields.io/badge/-Akhila0714-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Akhila0714)
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Akhila0714)
 
 <br/><br/>
 
@@ -151,9 +153,9 @@ Real-time activity recognition from live webcam streams using 3D body landmark e
 
 <br/>
 
-[![Gmail](https://img.shields.io/badge/-cherepallyakhila%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:cherepallyakhila@gmail.com)&nbsp;&nbsp;
+[![Gmail](https://img.shields.io/badge/-Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:cherepallyakhila@gmail.com)&nbsp;&nbsp;
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cherepallyakhila/)&nbsp;&nbsp;
-[![GitHub](https://img.shields.io/badge/-Akhila0714-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Akhila0714)
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Akhila0714)
 
 </div>
 
