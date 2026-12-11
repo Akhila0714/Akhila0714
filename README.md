@@ -1,195 +1,168 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Akhila+%F0%9F%91%8B;Computer+Science+Undergrad;AI+%26+Full-Stack+Developer;Passionate+Problem+Solver" alt="Typing SVG" />
-</h1>
+<div align="center">
 
-<p align="center">
-  <a href="mailto:cherepallyakhila@gmail.com"><img src="https://img.shields.io/badge/Gmail-cherepallyakhila%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/cherepallyakhila/"><img src="https://img.shields.io/badge/LinkedIn-Cherepally%20Akhila-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/Akhila0714"><img src="https://img.shields.io/badge/GitHub-Akhila0714-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:11998e,100:38ef7d&height=180&section=header&text=Cherepally%20Akhila&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Undergrad%20%7C%20AI%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=16" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Akhila0714&label=Profile+Views&color=6C63FF&style=flat-square" alt="profile views" />
-</p>
+<br/>
+
+<a href="mailto:cherepallyakhila@gmail.com"><img src="https://img.shields.io/badge/Gmail-cherepallyakhila%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+&nbsp;•&nbsp;
+<a href="https://www.linkedin.com/in/cherepallyakhila/"><img src="https://img.shields.io/badge/LinkedIn-Cherepally%20Akhila-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+&nbsp;•&nbsp;
+<a href="https://github.com/Akhila0714"><img src="https://img.shields.io/badge/GitHub-Akhila0714-181717?style=flat-square&logo=github&logoColor=white"/></a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38ef7d&center=true&vCenter=true&width=500&lines=Building+AI+%26+Full-Stack+Applications;AWS+Certified+Solutions+Architect;Machine+Learning+%7C+Computer+Vision+%7C+NLP;Open+to+SDE+%26+AI%2FML+Opportunities" alt="Typing SVG" />
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=Akhila0714&label=Profile+Views&color=38ef7d&style=flat-square)
+
+</div>
+
+---
+
+## 🧭 Quick Overview
+
+| | |
+|---|---|
+| 🎓 **Education** | B.Tech in Computer Science — SR University, Warangal (CGPA: 8.6 / 10) |
+| 🤖 **AI Focus** | Machine Learning, Deep Learning, Computer Vision, NLP |
+| 🌐 **Development** | Full-Stack Web · React · Node.js · Express · MySQL |
+| ☁️ **Cloud** | AWS Certified Solutions Architect – Associate |
+| 🗣️ **Languages** | Python, C, SQL |
+| 🧰 **Tools** | Git, GitHub, Docker, VS Code |
+| 🎯 **Career Focus** | Software Engineering & AI/ML Roles |
+| 📅 **Graduating** | May 2027 |
 
 ---
 
 ## 👩‍💻 About Me
 
-> *Computer Science undergraduate at SR University (CGPA: 8.6/10), building at the intersection of AI and software engineering.*
+Computer Science undergraduate passionate about building things that work — from real-time AI systems to full-stack web applications. I combine ML and software engineering to solve practical problems, and I enjoy every layer of the stack.
 
-- 🎯 Actively seeking **Software Engineering** and **AI/ML** roles at product and service companies
-- 🧠 Working with **Machine Learning, Deep Learning, Computer Vision, and NLP**
-- 🌐 Building full-stack applications with **React, Node.js, Express, and MySQL**
-- ☁️ **AWS Certified Solutions Architect – Associate**
-- 📍 Expected graduation: **May 2027**
-
----
-
-## 🎓 Education
-
-<table>
-<tr>
-<td><b>🏛️ SR University</b></td>
-<td>B.Tech – Computer Science</td>
-<td>Aug 2023 – May 2027</td>
-<td><b>CGPA: 8.6 / 10</b></td>
-</tr>
-<tr>
-<td><b>🏫 Sri Chaitanya Junior College</b></td>
-<td>MPC (Class 12)</td>
-<td>Aug 2021 – May 2023</td>
-<td>—</td>
-</tr>
-</table>
+Currently focused on strengthening core **Data Structures & Algorithms**, shipping production-quality projects, and landing a role at a great engineering team.
 
 ---
 
 ## 🛠️ Tech Stack
 
-<p align="center">
+**Languages**
 
-**Languages**<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**AI / Machine Learning**<br/>
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
+**AI / Machine Learning**
 
-**Data & Analytics**<br/>
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-**Web & Backend**<br/>
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+**Data & Analytics**
 
-**Tools & Platforms**<br/>
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
-</p>
+**Web & Backend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+**Cloud & Tools**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
+## 🚀 Projects
 
 ### 🏷️ WaitWise — Queue Management System
-![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+`React` `Node.js` `Express.js` `MySQL` `Sequelize` `Docker`
 
-Full-stack queue management platform with customer, staff, and admin portals — service selection, digital token generation, live queue tracking, and counter management.
+A full-stack queue management platform with separate portals for customers, staff, and admins — covering service selection, digital token generation, live queue tracking, and counter management.
 
-**Highlights:**
-- ✅ Priority scheduling for emergency & senior customers
-- ✅ Admin dashboard with queue analytics & simulation
-- ✅ MySQL containerized via Docker Compose + automated tests
+- Priority-aware scheduling for emergency and senior customers, auto-allocated to the least-loaded eligible counter
+- Admin dashboard with queue analytics and a scheduling simulation
+- MySQL containerized with Docker Compose; automated backend tests included
 
-</td>
-<td width="50%" valign="top">
+---
 
-### 🎨 AI Facial Composite Generation
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+### 🎨 AI-Driven Facial Composite Generation
+`Python` `PyTorch` `Stable Diffusion` `OpenCV` `FaceNet` `Scikit-learn` `Streamlit`
 
-Generates facial sketches from text descriptions using Stable Diffusion, retrieves the closest matches from an image collection using FaceNet embeddings + cosine similarity.
+Generates facial sketches from text descriptions using Stable Diffusion, converts reference photos to sketches with OpenCV, then ranks the closest matches from an image collection using FaceNet embeddings and cosine similarity.
 
-**Highlights:**
-- ✅ Stable Diffusion text-to-sketch generation
-- ✅ Top-5 candidate retrieval via cosine similarity
-- ✅ Interactive Streamlit review interface
+- Top-5 candidate retrieval via FaceNet embeddings + cosine similarity
+- Interactive Streamlit interface with colorized outputs and similarity scores
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+---
 
 ### 📝 Hybrid Text Classifier
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+`Python` `TensorFlow` `Transformers`
 
-Deep learning NLP classifier with custom preprocessing pipelines, outperforming RNN and LSTM baselines in classification accuracy and robustness.
+Deep learning NLP classifier with custom preprocessing pipelines. Benchmarked against RNN and LSTM baselines — achieved higher classification accuracy and robustness.
 
-**Highlights:**
-- ✅ Custom NLP preprocessing pipeline
-- ✅ Outperforms RNN & LSTM baselines
-- ✅ Transformer-based architecture
-
-</td>
-<td width="50%" valign="top">
+---
 
 ### 🏃 Human Activity Recognition System
-![MediaPipe](https://img.shields.io/badge/-MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
-![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+`Python` `MediaPipe` `OpenCV`
 
-Real-time activity recognition from live webcam streams using 3D body landmark extraction, optimised for low-latency posture analysis and activity detection.
-
-**Highlights:**
-- ✅ Real-time 3D body landmark extraction
-- ✅ MediaPipe feature engineering pipeline
-- ✅ Low-latency inference optimisation
-
-</td>
-</tr>
-</table>
+Real-time activity recognition from live webcam streams using 3D body landmark extraction via MediaPipe, optimized for low-latency posture analysis and activity detection.
 
 ---
 
 ## 🏅 Certifications
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS%20Academy-Cloud%20Foundations-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS%20Academy-Data%20Engineering%20Internship-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-</p>
+- 🏆 **AWS Certified Solutions Architect – Associate**
+- ☁️ **AWS Academy Graduate** – Cloud Foundations
+- 💼 **Data Engineering Virtual Internship** – AWS Academy (EduSkills)
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Akhila0714&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" alt="GitHub Stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Akhila0714&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akhila0714&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="48%" alt="Top Languages"/>
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=Akhila0714&show_icons=true&theme=merko&hide_border=true&count_private=true" width="47%"/>
+&nbsp;
+<img src="https://streak-stats.demolab.com?user=Akhila0714&theme=merko&hide_border=true" width="47%"/>
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akhila0714&layout=compact&theme=merko&hide_border=true&langs_count=8" width="47%"/>
+
+</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-<p align="center">
-  <i>I'm actively looking for Software Engineering and AI/ML opportunities. If you're hiring or want to collaborate, reach out!</i>
-  <br/><br/>
-  <a href="mailto:cherepallyakhila@gmail.com">
-    <img src="https://img.shields.io/badge/Say%20Hello-cherepallyakhila%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/cherepallyakhila/">
-    <img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer"/>
-</p>
+*Actively seeking Software Engineering and AI/ML opportunities — open to full-time and internship roles.*
+
+<br/>
+
+<a href="mailto:cherepallyakhila@gmail.com"><img src="https://img.shields.io/badge/Gmail-cherepallyakhila%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/cherepallyakhila/"><img src="https://img.shields.io/badge/LinkedIn-Cherepally%20Akhila-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+&nbsp;&nbsp;
+<a href="https://github.com/Akhila0714"><img src="https://img.shields.io/badge/GitHub-Akhila0714-181717?style=flat-square&logo=github&logoColor=white"/></a>
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38ef7d,100:11998e&height=100&section=footer"/>
+</div>
